@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Project Manager",
+  "description": "An intelligent project management tool powered by the Gemini API. Organize tasks on a Kanban board, and leverage AI to summarize project status, suggest next steps, and generate subtasks.",
+  "requestFramePermissions": []
+}
